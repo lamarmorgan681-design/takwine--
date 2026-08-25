@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>إنشاء حساب | تكوين</title>
+
+    <link
+        rel="stylesheet"
+        href="../css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/components.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/responsive.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- ========================================
+         NAVBAR
+    ========================================= -->
+
+    <header class="navbar">
+
+        <div class="container navbar-container">
+
+            <a
+                href="../index.html"
+                class="logo"
+            >
+                تكوين
+            </a>
+
+
+            <div class="navbar-actions">
+
+                <a
+                    href="login.html"
+                    class="btn btn-outline"
+                >
+                    تسجيل الدخول
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ========================================
+         SIGN UP
+    ========================================= -->
+
+    <main>
+
+        <section class="auth-section">
+
+            <div class="container">
+
+                <div class="auth-container">
+
+
+                    <div class="auth-header">
+
+                        <span class="section-label">
+                            ابدأ رحلتك
+                        </span>
+
+                        <h1>
+                            إنشاء حساب
+                        </h1>
+
+                        <p>
+                            أنشئ حسابك وانضم إلى مجتمع
+                            القراء والكتّاب في تكوين.
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- MESSAGE -->
+
+                    <div
+                        id="signupMessage"
+                        aria-live="polite"
+                    ></div>
+
+
+
+                    <!-- FORM -->
+
+                    <form
+                        id="signupForm"
+                        class="auth-form"
+                    >
+
+
+                        <!-- NAME -->
+
+                        <div class="form-group">
+
+                            <label for="signupName">
+                                الاسم
+                            </label>
+
+                            <input
+                                type="text"
+                                id="signupName"
+                                name="name"
+                                placeholder="اكتب اسمك"
+                                autocomplete="name"
+                                required
+                            >
+
+                        </div>
+
+
+
+                        <!-- EMAIL -->
+
+                        <div class="form-group">
+
+                            <label for="signupEmail">
+                                البريد الإلكتروني
+                            </label>
+
+                            <input
+                                type="email"
+                                id="signupEmail"
+                                name="email"
+                                placeholder="example@email.com"
+                                autocomplete="email"
+                                required
+                            >
+
+                        </div>
+
+
+
+                        <!-- ACCOUNT TYPE -->
+
+                        <div class="form-group">
+
+                            <label for="accountType">
+                                نوع الحساب
+                            </label>
+
+                            <select
+                                id="accountType"
+                                name="accountType"
+                                required
+                            >
+
+                                <option value="">
+                                    اختر نوع الحساب
+                                </option>
+
+                                <option value="reader">
+                                    قارئ
+                                </option>
+
+                                <option value="writer">
+                                    كاتب
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+
+                        <!-- PASSWORD -->
+
+                        <div class="form-group">
+
+                            <label for="signupPassword">
+                                كلمة المرور
+                            </label>
+
+                            <input
+                                type="password"
+                                id="signupPassword"
+                                name="password"
+                                placeholder="6 أحرف على الأقل"
+                                autocomplete="new-password"
+                                minlength="6"
+                                required
+                            >
+
+                        </div>
+
+
+
+                        <!-- TERMS -->
+
+                        <div class="terms-check">
+
+                            <label>
+
+                                <input
+                                    type="checkbox"
+                                    id="acceptTerms"
+                                    required
+                                >
+
+                                <span>
+                                    أوافق على شروط استخدام منصة تكوين
+                                    وسياسة الخصوصية.
+                                </span>
+
+                            </label>
+
+                        </div>
+
+
+
+                        <!-- SUBMIT -->
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary auth-submit"
+                        >
+                            إنشاء الحساب
+                        </button>
+
+
+                    </form>
+
+
+
+                    <!-- FOOTER -->
+
+                    <div class="auth-footer">
+
+                        <span>
+                            لديك حساب بالفعل؟
+                        </span>
+
+                        <a href="login.html">
+                            تسجيل الدخول
+                        </a>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ========================================
+         FOOTER
+    ========================================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-bottom">
+
+            <p>
+                © 2026 تكوين. جميع الحقوق محفوظة.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="../js/main.js"></script>
+
+    <script src="../js/navigation.js"></script>
+
+    <script src="../js/interactions.js"></script>
+
+
+</body>
+
+</html>

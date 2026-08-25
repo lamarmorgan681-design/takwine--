@@ -1,0 +1,457 @@
+/* =========================================
+   TAKWINE — RESPONSIVE DESIGN
+========================================= */
+
+
+/* =========================================
+   TABLETS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .main-nav {
+        gap: 16px;
+    }
+
+
+    .navbar-actions {
+        gap: 7px;
+    }
+
+
+    .features-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .works-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .profile-grid {
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .work-feature {
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .work-feature-cover {
+        min-height: 330px;
+    }
+
+
+    .magazine-feature {
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .magazine-feature-cover {
+        min-height: 300px;
+    }
+
+
+    .newsletter {
+        grid-template-columns:
+            1fr;
+    }
+
+}
+
+
+/* =========================================
+   SMALL TABLETS / LARGE PHONES
+========================================= */
+
+@media (max-width: 800px) {
+
+    .navbar-container {
+        min-height: 72px;
+
+        flex-wrap: wrap;
+
+        padding:
+            12px 0;
+    }
+
+
+    .main-nav {
+
+        order: 3;
+
+        width: 100%;
+
+        overflow-x: auto;
+
+        justify-content: flex-start;
+
+        padding-bottom: 4px;
+
+        scrollbar-width: none;
+    }
+
+
+    .main-nav::-webkit-scrollbar {
+        display: none;
+    }
+
+
+    .main-nav a {
+        white-space: nowrap;
+    }
+
+
+    .section {
+        padding:
+            65px 0;
+    }
+
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+
+    .section-heading h1 {
+        font-size: 42px;
+    }
+
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+
+    .event-feature {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 30px;
+    }
+
+
+    .event-date {
+        width: 100px;
+        height: 100px;
+    }
+
+
+    .event-date strong {
+        font-size: 35px;
+    }
+
+
+    .footer-container {
+        flex-direction: column;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .container {
+        width:
+            min(
+                calc(100% - 28px),
+                var(--container-width)
+            );
+    }
+
+
+    /* NAVBAR */
+
+    .navbar-container {
+        gap: 12px;
+    }
+
+
+    .logo {
+        font-size: 24px;
+    }
+
+
+    .navbar-actions .btn {
+        min-height: 38px;
+
+        padding:
+            8px 12px;
+
+        font-size: 12px;
+    }
+
+
+    .login-link {
+        font-size: 12px;
+    }
+
+
+    .main-nav {
+        gap: 20px;
+    }
+
+
+    .main-nav a {
+        font-size: 12px;
+    }
+
+
+    /* SECTIONS */
+
+    .section {
+        padding:
+            50px 0;
+    }
+
+
+    .section-heading h1 {
+        font-size: 34px;
+    }
+
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+
+    .section-heading p {
+        font-size: 13px;
+    }
+
+
+    /* GRIDS */
+
+    .features-grid,
+    .works-grid {
+        grid-template-columns:
+            1fr;
+    }
+
+
+    /* CARDS */
+
+    .feature-card {
+        padding: 25px;
+    }
+
+
+    /* AUTH */
+
+    .auth-section {
+        padding:
+            45px 0;
+    }
+
+
+    .auth-container {
+        padding: 25px 20px;
+
+        border-radius:
+            var(--radius-medium);
+    }
+
+
+    .auth-header h1 {
+        font-size: 30px;
+    }
+
+
+    .form-options {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    /* PROFILE */
+
+    .profile-header {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 28px 20px;
+    }
+
+
+    .profile-main-info {
+        width: 100%;
+    }
+
+
+    .dashboard-actions {
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .profile-stats {
+        grid-template-columns:
+            1fr;
+    }
+
+
+    /* WORK FEATURE */
+
+    .work-feature-cover {
+        min-height: 260px;
+
+        padding: 28px;
+    }
+
+
+    .work-feature-cover h2 {
+        font-size: 30px;
+    }
+
+
+    .work-feature-content {
+        padding: 28px 22px;
+    }
+
+
+    .work-feature-content h2 {
+        font-size: 28px;
+    }
+
+
+    /* MAGAZINE */
+
+    .magazine-feature-cover {
+        min-height: 240px;
+
+        padding: 28px;
+    }
+
+
+    .magazine-feature-content {
+        padding: 30px 22px;
+    }
+
+
+    .magazine-feature-content h2 {
+        font-size: 28px;
+    }
+
+
+    /* NEWSLETTER */
+
+    .newsletter {
+        padding: 25px 20px;
+    }
+
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+
+    .newsletter-form .btn {
+        width: 100%;
+    }
+
+
+    /* EVENTS */
+
+    .event-feature {
+        padding: 25px 20px;
+    }
+
+
+    .event-feature-content h2 {
+        font-size: 28px;
+    }
+
+
+    .event-meta {
+        flex-direction: column;
+
+        gap: 5px;
+    }
+
+
+    /* FOOTER */
+
+    .footer {
+        padding-top: 40px;
+    }
+
+
+    .footer-links {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 12px;
+    }
+
+
+    /* MODAL */
+
+    .modal {
+        padding: 25px 20px;
+    }
+
+}
+
+
+/* =========================================
+   VERY SMALL PHONES
+========================================= */
+
+@media (max-width: 400px) {
+
+    .container {
+        width:
+            calc(100% - 22px);
+    }
+
+
+    .navbar-actions .login-link {
+        display: none;
+    }
+
+
+    .navbar-actions .btn {
+        padding:
+            7px 10px;
+
+        font-size: 11px;
+    }
+
+
+    .section-heading h1 {
+        font-size: 30px;
+    }
+
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+
+    .auth-container {
+        padding:
+            22px 16px;
+    }
+
+
+    .btn {
+        padding:
+            9px 16px;
+    }
+
+}

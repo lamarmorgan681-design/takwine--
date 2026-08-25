@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>تسجيل الدخول | تكوين</title>
+
+    <link
+        rel="stylesheet"
+        href="../css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/components.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/responsive.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- ========================================
+         NAVBAR
+    ========================================= -->
+
+    <header class="navbar">
+
+        <div class="container navbar-container">
+
+            <a
+                href="../index.html"
+                class="logo"
+            >
+                تكوين
+            </a>
+
+
+            <div class="navbar-actions">
+
+                <a
+                    href="signup.html"
+                    class="btn btn-outline"
+                >
+                    إنشاء حساب
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ========================================
+         LOGIN
+    ========================================= -->
+
+    <main>
+
+        <section class="auth-section">
+
+            <div class="container">
+
+                <div class="auth-container">
+
+
+                    <div class="auth-header">
+
+                        <span class="section-label">
+                            مرحبًا بعودتك
+                        </span>
+
+                        <h1>
+                            تسجيل الدخول
+                        </h1>
+
+                        <p>
+                            سجّل دخولك إلى حسابك
+                            واستكمل رحلتك في تكوين.
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- MESSAGE -->
+
+                    <div
+                        id="loginMessage"
+                        aria-live="polite"
+                    ></div>
+
+
+
+                    <!-- FORM -->
+
+                    <form
+                        id="loginForm"
+                        class="auth-form"
+                    >
+
+
+                        <!-- EMAIL -->
+
+                        <div class="form-group">
+
+                            <label for="loginEmail">
+                                البريد الإلكتروني
+                            </label>
+
+                            <input
+                                type="email"
+                                id="loginEmail"
+                                name="email"
+                                placeholder="example@email.com"
+                                autocomplete="email"
+                                required
+                            >
+
+                        </div>
+
+
+
+                        <!-- PASSWORD -->
+
+                        <div class="form-group">
+
+                            <label for="loginPassword">
+                                كلمة المرور
+                            </label>
+
+                            <input
+                                type="password"
+                                id="loginPassword"
+                                name="password"
+                                placeholder="أدخل كلمة المرور"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                        </div>
+
+
+
+                        <!-- OPTIONS -->
+
+                        <div class="form-options">
+
+                            <label class="remember-me">
+
+                                <input
+                                    type="checkbox"
+                                    id="rememberMe"
+                                >
+
+                                <span>
+                                    تذكرني
+                                </span>
+
+                            </label>
+
+
+                            <a href="#">
+                                نسيت كلمة المرور؟
+                            </a>
+
+                        </div>
+
+
+
+                        <!-- SUBMIT -->
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary auth-submit"
+                        >
+                            تسجيل الدخول
+                        </button>
+
+
+                    </form>
+
+
+
+                    <!-- FOOTER -->
+
+                    <div class="auth-footer">
+
+                        <span>
+                            ليس لديك حساب؟
+                        </span>
+
+                        <a href="signup.html">
+                            أنشئ حسابًا جديدًا
+                        </a>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ========================================
+         FOOTER
+    ========================================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-bottom">
+
+            <p>
+                © 2026 تكوين. جميع الحقوق محفوظة.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="../js/main.js"></script>
+
+    <script src="../js/navigation.js"></script>
+
+    <script src="../js/interactions.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>نشر عمل جديد | تكوين</title>
+
+    <link
+        rel="stylesheet"
+        href="../css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/components.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/responsive.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- ========================================
+         NAVBAR
+    ========================================= -->
+
+    <header class="navbar">
+
+        <div class="container navbar-container">
+
+
+            <a
+                href="../index.html"
+                class="logo"
+            >
+                تكوين
+            </a>
+
+
+            <nav class="main-nav">
+
+                <a href="discover.html">
+                    اكتشف
+                </a>
+
+                <a href="authors.html">
+                    الكتّاب
+                </a>
+
+                <a href="works.html">
+                    الأعمال
+                </a>
+
+                <a href="magazine.html">
+                    المجلة
+                </a>
+
+                <a href="events.html">
+                    الفعاليات
+                </a>
+
+            </nav>
+
+
+            <div class="navbar-actions">
+
+                <a
+                    href="profile.html"
+                    class="btn btn-outline"
+                >
+                    حسابي
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ========================================
+         NEW WORK
+    ========================================= -->
+
+    <main>
+
+        <section class="section">
+
+            <div class="container">
+
+
+                <!-- HEADER -->
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        مساحة الكاتب
+                    </span>
+
+                    <h1>
+                        انشر عملك
+                    </h1>
+
+                    <p>
+                        حوّل فكرتك إلى عمل يمكن
+                        للقرّاء اكتشافه داخل تكوين.
+                    </p>
+
+                </div>
+
+
+
+                <!-- FORM -->
+
+                <div class="auth-container work-form-container">
+
+
+                    <div
+                        id="workMessage"
+                        aria-live="polite"
+                    ></div>
+
+
+                    <form
+                        id="newWorkForm"
+                        class="auth-form"
+                    >
+
+
+                        <!-- TITLE -->
+
+                        <div class="form-group">
+
+                            <label for="workTitle">
+                                عنوان العمل
+                            </label>
+
+                            <input
+                                type="text"
+                                id="workTitle"
+                                name="title"
+                                placeholder="اكتب عنوان العمل"
+                                required
+                            >
+
+                        </div>
+
+
+
+                        <!-- TYPE -->
+
+                        <div class="form-group">
+
+                            <label for="workType">
+                                نوع العمل
+                            </label>
+
+                            <select
+                                id="workType"
+                                name="type"
+                                required
+                            >
+
+                                <option value="">
+                                    اختر نوع العمل
+                                </option>
+
+                                <option value="رواية">
+                                    رواية
+                                </option>
+
+                                <option value="قصة قصيرة">
+                                    قصة قصيرة
+                                </option>
+
+                                <option value="مقال">
+                                    مقال
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+
+                        <!-- GENRE -->
+
+                        <div class="form-group">
+
+                            <label for="workGenre">
+                                التصنيف
+                            </label>
+
+                            <select
+                                id="workGenre"
+                                name="genre"
+                                required
+                            >
+
+                                <option value="">
+                                    اختر التصنيف
+                                </option>
+
+                                <option value="فانتازيا">
+                                    فانتازيا
+                                </option>
+
+                                <option value="رعب">
+                                    رعب
+                                </option>
+
+                                <option value="غموض">
+                                    غموض
+                                </option>
+
+                                <option value="رومانسية">
+                                    رومانسية
+                                </option>
+
+                                <option value="دراما">
+                                    دراما
+                                </option>
+
+                                <option value="خيال علمي">
+                                    خيال علمي
+                                </option>
+
+                                <option value="أدب">
+                                    أدب
+                                </option>
+
+                                <option value="أخرى">
+                                    أخرى
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+
+                        <!-- DESCRIPTION -->
+
+                        <div class="form-group">
+
+                            <label for="workDescription">
+                                نبذة عن العمل
+                            </label>
+
+                            <textarea
+                                id="workDescription"
+                                name="description"
+                                rows="7"
+                                placeholder="اكتب نبذة قصيرة تشجع القارئ على اكتشاف عملك..."
+                                required
+                            ></textarea>
+
+                        </div>
+
+
+
+                        <!-- COVER NOTE -->
+
+                        <div class="form-note">
+
+                            <strong>
+                                ملاحظة
+                            </strong>
+
+                            <p>
+                                في المرحلة القادمة سنضيف
+                                إمكانية رفع غلاف العمل
+                                وإضافة الملف أو الفصول.
+                            </p>
+
+                        </div>
+
+
+
+                        <!-- SUBMIT -->
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary auth-submit"
+                        >
+                            نشر العمل
+                        </button>
+
+
+                    </form>
+
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ========================================
+         FOOTER
+    ========================================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+
+            <div class="footer-brand">
+
+                <a
+                    href="../index.html"
+                    class="logo"
+                >
+                    تكوين
+                </a>
+
+                <p>
+                    مساحة تجمع الحكايات وأصحابها.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="discover.html">
+                    اكتشف
+                </a>
+
+                <a href="authors.html">
+                    الكتّاب
+                </a>
+
+                <a href="works.html">
+                    الأعمال
+                </a>
+
+                <a href="magazine.html">
+                    المجلة
+                </a>
+
+                <a href="events.html">
+                    الفعاليات
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="container footer-bottom">
+
+            <p>
+                © 2026 تكوين. جميع الحقوق محفوظة.
+            </p>
+
+        </div>
+
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="../js/main.js"></script>
+
+    <script src="../js/navigation.js"></script>
+
+    <script src="../js/interactions.js"></script>
+
+
+</body>
+
+</html>
